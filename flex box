@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>flex box</title>
+    <style>
+    .container{
+        display: flex;
+        background-color: dodgerblue;
+        justify-content: center;
+        justify-content: space-around;
+        height: 200px;
+        align-items: center;
+
+        
+    }
+    .container div{
+        background-color: red;
+        margin: 10px;
+        padding: 20px;
+        font-size: 25px;
+        border: radius 5px; 
+    }
+
+    </style>
+</head>
+<body>
+    <h1>create a flex container</h1>
+    <div class="container">
+        <div>ONE</div>
+        <div>TWO</div>
+        <div>THREE</div>
+    </div>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quae amet nemo laboriosam velit doloremque voluptatibus ut quos voluptates tempore quo? Incidunt ipsa neque dolor vel ipsam recusandae dolore nostrum debitis.</p>
+    
+</body>
+</html>
